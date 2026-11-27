@@ -1,0 +1,4 @@
+*.db
+*.jsonl
+exportedconvos/
+__pycache__/
