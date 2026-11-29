@@ -27,7 +27,7 @@ test -d ~/.local/share/opencode && echo "opencode store: found" || echo "opencod
 
 Ask these as a single question batch. Show the default in parentheses so a bare "yes" works.
 
-1. **Where should I install the tool?** (default `~/helpers/md-exporter`)
+1. **Where should I install the tool?** (default `~/helpers/html-exporter`)
 2. **Where should exports be saved by default?** (default `~/exportedconvos` — on Android many people prefer `download`)
 3. **Should I register a slash command?** and under what name? (default `exporthtml`; say no to skip)
 4. **Anything to keep?** Only if an older copy exists at the target path — offer to back it up to `<path>.bak` rather than overwrite.
@@ -39,7 +39,7 @@ Accept Android shortcuts the tool already understands: `download`, `documents`, 
 Run this **from the folder containing this README**, with the two answers filled in:
 
 ```bash
-INSTALL_DIR=~/helpers/md-exporter     # from answer 1
+INSTALL_DIR=~/helpers/html-exporter     # from answer 1
 OUT_DIR=~/exportedconvos              # from answer 2
 
 mkdir -p "$INSTALL_DIR" ~/.config/exporthtml
